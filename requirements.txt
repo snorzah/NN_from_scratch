@@ -1,0 +1,9 @@
+numpy
+scipy
+sympy
+matplotlib
+seaborn
+pandas
+torchvision
+IPyKernel
+Pillow
