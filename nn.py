@@ -1,4 +1,5 @@
 import numpy as np
+# this kind of sucks, because it uses SGD with batch size = 1, so it takes forever to train
 class NN():
   def __init__(self, n_input: int, n_hidden: int, n_output: int):
     # kaiming initialization of weights since we're using ReLU
